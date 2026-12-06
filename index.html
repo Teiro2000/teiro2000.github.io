@@ -65,6 +65,10 @@ p { margin: 0 0 14px; }
 .job h3 { margin: 0; font-size: 17px; }
 .job .meta { color: var(--muted); font-size: 14px; margin: 2px 0 6px; }
 .job p { margin: 0; font-size: 16px; }
+.job ul { margin: 0; padding-left: 20px; font-size: 16px; }
+.job li { margin-bottom: 4px; }
+.skills p { margin: 0 0 8px; font-size: 16px; }
+.skills p:last-child { margin-bottom: 0; }
 .edu p { margin: 0 0 8px; font-size: 16px; }
 .edu strong { color: var(--text); }
 footer { border-top: 1px solid var(--border); margin-top: 8px; padding: 26px 0 60px; color: var(--muted); font-size: 15px; }
@@ -93,21 +97,17 @@ footer a:hover { text-decoration: underline; }
   <main>
     <section>
       <p class="eyebrow">About</p>
-      <p class="lead">I am an IT support professional based in Toronto with two years of experience in technical support and customer onboarding. I enjoy solving problems methodically, explaining technical steps in plain language, and taking ownership of an issue until it is resolved. I am currently deepening my cloud knowledge through the Microsoft AZ-900 certification and building hands-on infrastructure skills in my own home lab.</p>
+      <p class="lead">I am an IT support professional based in Toronto with over two years of experience in IT support and help desk roles. I currently provide freelance IT support, troubleshooting hardware, software, connectivity, and account issues for non-technical users. I hold the Google IT Support Professional Certificate and am building hands-on Windows Server, Active Directory, and Entra ID skills in my own home lab. I am calm and clear with non-technical users, disciplined about documentation and escalation, and fluent in English and Portuguese.</p>
     </section>
 
     <section>
-      <p class="eyebrow">Core Skills</p>
-      <div class="tags">
-        <span class="tag">Desktop and technical support</span>
-        <span class="tag">Customer onboarding</span>
-        <span class="tag">Windows 11</span>
-        <span class="tag">Microsoft 365</span>
-        <span class="tag">Active Directory</span>
-        <span class="tag">Networking (TCP/IP, DNS, DHCP, VPN)</span>
-        <span class="tag">Troubleshooting</span>
-        <span class="tag">Ticketing and documentation</span>
-        <span class="tag">HTML and CSS (foundational)</span>
+      <p class="eyebrow">Technical Skills</p>
+      <div class="skills">
+        <p><strong>Operating Systems:</strong> Windows 10 and 11, Windows Server 2025, basic macOS</p>
+        <p><strong>Cloud and Identity:</strong> Microsoft 365 (Teams, Outlook, OneDrive, SharePoint, Exchange Online), Entra ID, Active Directory, Group Policy</p>
+        <p><strong>Endpoint and Support Tools:</strong> Device imaging and deployment, Intune (familiar), Jira ticketing, remote support</p>
+        <p><strong>Networking:</strong> TCP/IP, DNS, DHCP, VPN, Wi-Fi connectivity troubleshooting</p>
+        <p><strong>Security:</strong> Multi-factor authentication, endpoint security, phishing awareness, access management</p>
       </div>
     </section>
 
@@ -134,7 +134,7 @@ footer a:hover { text-decoration: underline; }
       <div class="card">
         <h3>Windows Server and Active Directory Home Lab</h3>
         <p class="meta">Self-directed, 2026</p>
-        <p>A Windows Server 2025 domain I built from scratch in VirtualBox with a domain-joined Windows 11 client. I configured Active Directory, Group Policy, DNS, and DHCP, and I manage users, groups, and permissions hands-on to practice the day-to-day administration behind real IT support work.</p>
+        <p>A Windows Server 2025 domain I built from scratch in VirtualBox with a domain-joined Windows 11 client. I configured Active Directory, Group Policy, DNS, and DHCP, and created and managed users, security groups, organizational units, and role-based access and permissions, troubleshooting authentication and access issues along the way. The full build is documented in a public writeup as a hands-on demonstration of identity and access administration.</p>
         <div class="stack">
           <span>Windows Server 2025</span><span>Active Directory</span><span>Group Policy</span><span>DNS</span><span>DHCP</span><span>VirtualBox</span>
         </div>
@@ -145,22 +145,49 @@ footer a:hover { text-decoration: underline; }
     <section>
       <p class="eyebrow">Experience</p>
       <div class="job">
+        <h3>IT Support Specialist, Freelance</h3>
+        <p class="meta">Self-employed, Toronto, ON &middot; Mar 2026 to Present</p>
+        <ul>
+          <li>Act as the first point of contact for end users, taking support calls, logging tickets, and handling password resets, Active Directory account unlocks, and procedural questions.</li>
+          <li>Troubleshoot hardware, software, and connectivity issues over the phone, escalating to L2 and L3 technicians when needed, and accompany them on-site for issues that cannot be fixed remotely.</li>
+          <li>Create user accounts and provision access to Microsoft 365 resources, including SharePoint sites and mailboxes.</li>
+          <li>Install and configure hardware and software, re-image computers, and prepare customer orders.</li>
+        </ul>
+      </div>
+      <div class="job">
         <h3>Computer Repair Technician</h3>
         <p class="meta">Renewed Computer Technology, Mississauga, ON &middot; Dec 2025 to Mar 2026</p>
-        <p>Provided technical support and troubleshooting on Windows systems, imaging and configuring devices and validating each build before release while meeting a 40-unit daily quota.</p>
+        <ul>
+          <li>Deployed and configured Windows desktops and laptops while consistently meeting a 40-unit daily production quota.</li>
+          <li>Diagnosed and resolved hardware, software, and connectivity issues, documenting each resolution for future reference.</li>
+          <li>Followed established procedures and escalated complex issues with full diagnostic detail.</li>
+        </ul>
       </div>
       <div class="job">
         <h3>LMS Support and Portfolios Assistant</h3>
         <p class="meta">Queen's College, Mississauga, ON &middot; Sep 2023 to Sep 2024</p>
-        <p>Onboarded and supported instructors and staff across 155 courses by phone, email, and screen sharing, resolving software and connectivity issues and maintaining documentation and knowledge-base articles.</p>
+        <ul>
+          <li>Resolved help desk requests from instructors and staff within a 48-hour SLA, maintaining a 99% satisfaction rating on Jira tickets.</li>
+          <li>Reviewed and supported 150 courses across a semester, resolving software, access, and connectivity issues through to confirmed resolution.</li>
+          <li>Created and managed user accounts and access during onboarding and offboarding.</li>
+          <li>Built and maintained knowledge base articles, reducing repeat tickets for common issues.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <h3>Customer Service Clerk</h3>
+        <p class="meta">Sobeys, Toronto, ON &middot; Sep 2018 to Sep 2020</p>
+        <ul>
+          <li>Delivered high-volume customer service to non-technical customers, resolving concerns promptly and professionally.</li>
+          <li>Handled transactions accurately and supported a clean, organized, well-stocked environment as part of a team.</li>
+        </ul>
       </div>
     </section>
 
     <section class="edu">
       <p class="eyebrow">Education and Certifications</p>
-      <p><strong>Bachelor of Science, Computer Science</strong><br>Toronto Metropolitan University, 2018 to 2022</p>
-      <p><strong>Google IT Support Professional Certificate</strong> (Completed)</p>
-      <p><strong>Microsoft Azure Fundamentals (AZ-900)</strong> (In Progress)</p>
+      <p><strong>Bachelor of Science, Computer Science</strong><br>Toronto Metropolitan University, Sep 2018 to Oct 2022</p>
+      <p><strong>Google IT Support Professional Certificate</strong><br>Coursera &middot; Completed</p>
+      <p><strong>Windows Server 2025: Install and Configure Active Directory</strong><br>LinkedIn Learning &middot; Dec 2026</p>
     </section>
   </main>
 </div>
